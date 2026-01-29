@@ -1,0 +1,455 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* BODY */
+body {
+    background-color: #f5f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ---------------- NAVBAR ---------------- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #ffffff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.navbar nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    color: #2563eb;
+}
+
+/* ---------------- BUTTONS ---------------- */
+.btn-primary {
+    background: #2563eb;
+    color: #fff !important;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #1e4fd6;
+}
+
+.btn-outline {
+    border: 2px solid #2563eb;
+    color: #2563eb;
+    padding: 10px 22px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-outline:hover {
+    background: #2563eb;
+    color: #fff;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+.hero {
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f9fafc;
+    padding: 40px 20px;
+}
+
+/* IMPORTANT FIX */
+.hero-content {
+    max-width: 1100px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+
+    /* force horizontal text */
+    writing-mode: horizontal-tb;
+    transform: none;
+}
+
+/* HERO TEXT */
+.hero-text {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-text h1 {
+    font-size: 44px;
+    font-weight: 700;
+    color: #222;
+    line-height: 1.3;
+
+    /* FIX ROTATION BUG */
+    writing-mode: horizontal-tb;
+    transform: none;
+}
+
+.hero-text h1 span {
+    color: #2563eb;
+}
+
+.hero-text p {
+    margin-top: 16px;
+    font-size: 16px;
+    color: #555;
+    max-width: 520px;
+}
+
+.hero-buttons {
+    margin-top: 30px;
+    display: flex;
+    gap: 15px;
+}
+
+/* HERO CARD */
+.hero-card {
+    flex: 0.9;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.hero-card h3 {
+    color: #2563eb;
+    margin-bottom: 12px;
+}
+
+.hero-card p,
+.hero-card li {
+    color: #444;
+}
+
+/* ---------------- FEATURES ---------------- */
+.features {
+    padding: 70px 8%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+}
+
+.feature-card {
+    background: #f8faff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    transition: transform 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+}
+
+.feature-card h4 {
+    margin-bottom: 10px;
+    color: #2563eb;
+}
+
+/* ---------------- CTA ---------------- */
+.cta {
+    padding: 70px 8%;
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    color: #fff;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.cta p {
+    margin-bottom: 25px;
+    font-size: 17px;
+}
+
+.cta .btn-primary {
+    background: #ffffff;
+    color: #2563eb !important;
+    font-weight: 600;
+}
+
+.cta .btn-primary:hover {
+    background: #e5eaff;
+}
+
+/* ---------------- FOOTER ---------------- */
+.footer {
+    padding: 20px;
+    background: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+@media (max-width: 900px) {
+    .hero-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text {
+        text-align: center;
+    }
+
+    .hero-text p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+
+/* LOGIN / REGISTER FORM BOX */
+.form-box {
+    width: 360px;
+    margin: 120px auto;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.form-box h2 {
+    margin-bottom: 25px;
+    font-size: 26px;
+    color: #2563eb;
+}
+
+/* INPUT FIELDS */
+.form-box input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 18px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+    font-size: 14px;
+}
+
+.form-box input:focus {
+    outline: none;
+    border-color: #2563eb;
+}
+
+/* BUTTON */
+.form-box button {
+    width: 100%;
+    padding: 12px;
+    font-size: 15px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+/* REGISTER LINK */
+.form-box p {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.form-box a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+/* REGISTER PAGE ENHANCEMENTS */
+.form-box h2 {
+    margin-bottom: 22px;
+    font-size: 26px;
+    color: #2563eb;
+}
+
+.form-box input[type="text"] {
+    text-transform: capitalize;
+}
+
+.form-box button {
+    margin-top: 10px;
+}
+
+.form-box p {
+    margin-top: 18px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+/* DASHBOARD CONTAINER */
+.dashboard {
+    width: 75%;
+    margin: 50px auto;
+}
+
+/* HEADINGS */
+.dashboard h2 {
+    margin-bottom: 20px;
+    font-size: 26px;
+    color: #2563eb;
+}
+
+.dashboard h3 {
+    margin-top: 40px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #374151;
+}
+
+/* UPLOAD FORM */
+.dashboard form {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.06);
+}
+
+/* FILE INPUT */
+.dashboard input[type="file"] {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+}
+
+/* FILE LIST */
+.file-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #ffffff;
+    padding: 15px 20px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+/* FILE NAME */
+.file-item span,
+.file-item {
+    font-size: 15px;
+    color: #1f2937;
+}
+
+/* ACTION BUTTONS */
+.file-item a {
+    margin-left: 15px;
+    text-decoration: none;
+    font-size: 14px;
+    color: #2563eb;
+    font-weight: 500;
+}
+
+.file-item a:last-child {
+    color: #dc2626; /* Delete in red */
+}
+
+/* ================= ABOUT PAGE ================= */
+
+/* Page background spacing */
+body {
+    background-color: #f5f7fb;
+}
+
+/* FEATURES SECTION (About Page) */
+.features {
+    padding: 80px 8%;
+    background: #ffffff;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 50px;
+    color: #1f2937;
+}
+
+/* Grid layout */
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* Feature cards */
+.feature-card {
+    background: #f8faff;
+    padding: 30px 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+.feature-card h4 {
+    margin-bottom: 12px;
+    font-size: 18px;
+    color: #2563eb;
+}
+
+.feature-card p {
+    font-size: 15px;
+    color: #4b5563;
+    line-height: 1.6;
+}
+
+/* FOOTER */
+.footer {
+    padding: 20px;
+    background: #0f172a;
+    color: #cbd5e1;
+    text-align: center;
+    font-size: 14px;
+}
